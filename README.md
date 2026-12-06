@@ -2,12 +2,16 @@
 
 A high-precision, easy-to-use 8-decade programmable thumbwheel resistor box designed for electronics testing, calibration, circuit prototyping, and educational labs.
 
-## Key Specifications
-* **Decades:** 8 Decades (0 Ω to 99,999,999 Ω / 1 Ω step resolution — *adjust if your range starts at 0.1 Ω*)
-* **Resistor Tolerance:** ±1% (or ±0.1%, *update to your actual spec*)
-* **Rated Power:** 0.5W per step (*update to your actual wattage*)
-* **Maximum Working Voltage:** 250V DC / AC peak (*update to your actual voltage rating*)
-* **Connectors:** Standard 4mm safety banana jack binding posts (Red / Black)
+## Available Models & Specifications
+
+| Feature | WY-RES-01 (Standard) | WY-RES-02 (Extended Range) | WY-RES-03 (High-Precision) |
+| :--- | :--- | :--- | :--- |
+| **Resistance Range** | 0.1 Ω – 9,999,999.9 Ω (~10 MΩ) | 0 Ω – 99,999,999 Ω (~100 MΩ) | 0 Ω – 99,999,999 Ω (~100 MΩ) |
+| **Step Resolution** | 0.1 Ω | 1 Ω | 1 Ω |
+| **Resistor Tolerance** | **±1%** | **±1%** | **±0.1%** |
+| **Decades** | 8 Decades | 8 Decades | 8 Decades |
+| **Rated Power** | 0.25W per step | 0.25W per step | 0.25W per step |
+| **Connectors** | Standard 4mm banana jack binding posts | Standard 4mm banana jack binding posts | Standard 4mm banana jack binding posts |
 
 ## How to Use
 1. Set all thumbwheel switches to `0` before connecting to a circuit.
@@ -16,7 +20,7 @@ A high-precision, easy-to-use 8-decade programmable thumbwheel resistor box desi
 4. Verify the total resistance with a multimeter before applying power to the circuit under test.
 
 ## Safety Notice
-* Do not exceed the maximum rated power or voltage limit.
+* Do not exceed the maximum rated power (0.25W per step) or voltage limit.
 * Disconnect power before switching resistance values under high-voltage or inductive loads.
 
 ## Purchase & Support
